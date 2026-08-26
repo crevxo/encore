@@ -1,20 +1,20 @@
 # Encore
 
 A macro recorder for macOS. Record what you do once, replay it as many times as
-you like. It also does plain repetition — one key or click on an interval —
+you like. It also does plain repetition -- one key or click on an interval --
 without recording anything.
 
 ## The two modes
 
-**Repeat** — pick a key or mouse button, set how often it fires, press the play
+**Repeat** -- pick a key or mouse button, set how often it fires, press the play
 hotkey. Interval, a random amount of variation, and how long each press is held
 are all adjustable.
 
-**Record** — press the record hotkey, do the thing, press it again to stop.
+**Record** -- press the record hotkey, do the thing, press it again to stop.
 Encore captures keystrokes, clicks and scrolling, and optionally mouse
 movement. Play it back at normal speed, faster or slower, once or on a loop.
 
-Recordings save to a library — double-click a row to load it.
+Recordings save to a library -- double-click a row to load it.
 
 ## Hotkeys
 
