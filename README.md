@@ -1,8 +1,7 @@
 # Encore
 
 A macro recorder for macOS. Record what you do once, replay it as many times as
-you like. It also repeats one key or click on an interval
-without recording anything.
+you like. It also repeats one key or click on an interval.
 
 ## The two modes
 
@@ -19,8 +18,8 @@ Recordings save to a library. Double-click a row to load it.
 ## Hotkeys
 
 Four: record, play, stop and repeat. They work anywhere, including full-screen
-games, which is the point of having them. Click a key in settings, then press
-the one you want; Delete clears it, Esc cancels.
+games. Click a key in settings, then press the one you want; Delete clears it,
+Esc cancels.
 
 ## Permissions
 
@@ -42,16 +41,14 @@ in Terminal:
 xattr -dr com.apple.quarantine /Applications/Encore.app
 ```
 
-That removes the "downloaded from the internet" flag. It's a standard macOS
-command and worth looking up rather than taking my word for it. After that the
-app opens normally for good.
+That removes the "downloaded from the internet" flag. After that the app opens
+normally.
 
 **Apple silicon only** (M1/M2/M3/M4). It will not run on an Intel Mac.
 
 ## Updates
 
-Encore checks this repository for updates when it opens. It asks before
-downloading or installing anything.
+Encore checks this repository for updates when it opens.
 
 ## Source
 
